@@ -1,0 +1,39 @@
+[
+    { "id": 1, "name": "Laptop ASUS ZenBook 14", "category": "laptops", "price": 4500000, "image": "img/laptop-asus.webp" },
+    { "id": 2, "name": "Mouse Ergonómico Logitech MX Master 3S", "category": "accessories", "price": 480000, "image": "img/mouse-logitech.webp" },
+   
+    { "id": 4, "name": "Teclado Mecánico Keychron K2", "category": "accessories", "price": 450000, "image": "img/teclado-keychron.webp" },
+   
+    { "id": 7, "name": "Audífonos Sony WH-1000XM4 Noise Cancelling", "category": "accessories", "price": 1100000, "image": "img/audifonos-sony.webp" },
+    { "id": 8, "name": "Laptop HP Pavilion 15", "category": "laptops", "price": 2800000, "image": "img/laptop-hp.webp" },
+   
+    { "id": 10, "name": "Monitor Profesional ASUS ProArt 24'", "category": "monitors", "price": 1500000, "image": "img/monitor-proart.webp" },
+    { "id": 11, "name": "Laptop Lenovo ThinkPad E14", "category": "laptops", "price": 3900000, "image": "img/thinkpad-e14.webp" },
+    { "id": 12, "name": "Mouse Gamer Razer DeathAdder V3", "category": "accessories", "price": 320000, "image": "img/mouse-razer.webp" },
+    { "id": 13, "name": "Teclado Logitech MX Keys S", "category": "accessories", "price": 550000, "image": "img/teclado-mxkeys.webp" },
+    { "id": 14, "name": "Monitor Samsung Odyssey G5 32'", "category": "monitors", "price": 1850000, "image": "img/monitor-odyssey.webp" },
+    { "id": 15, "name": "Laptop Dell Inspiron 16", "category": "laptops", "price": 3400000, "image": "img/dell-inspiron.webp" },
+    { "id": 16, "name": "Soporte Ventilador para Laptop RGB", "category": "accessories", "price": 120000, "image": "img/soporte-laptop.webp" },
+    { "id": 17, "name": "Monitor BenQ ZOWIE para eSports 24'", "category": "monitors", "price": 1150000, "image": "img/monitor-benq.webp" },
+    { "id": 18, "name": "Laptop Gamer Acer Nitro 5", "category": "laptops", "price": 4200000, "image": "img/acer-nitro.webp" },
+   
+    { "id": 20, "name": "Micrófono USB HyperX QuadCast S", "category": "accessories", "price": 680000, "image": "img/microfono-hyperx.webp" },
+    { "id": 21, "name": "Monitor Gigabyte M27Q KVM", "category": "monitors", "price": 1650000, "image": "img/monitor-gigabyte.webp" },
+    { "id": 22, "name": "Laptop ASUS ROG Zephyrus G14", "category": "laptops", "price": 7500000, "image": "img/asus-rog.webp" },
+    { "id": 23, "name": "Pad Mouse Térmico Extragrande", "category": "accessories", "price": 85000, "image": "img/mousepad-xl.webp" },
+    { "id": 24, "name": "Barra de Sonido para Monitor Xiaomi", "category": "accessories", "price": 190000, "image": "img/soundbar-xiaomi.webp" },
+    { "id": 25, "name": "Monitor Portable ViewSonic 16'", "category": "monitors", "price": 950000, "image": "img/monitor-portable.webp" },
+    { "id": 26, "name": "MacBook Pro M3 14'", "category": "laptops", "price": 9200000, "image": "img/macbook-pro.webp" },
+    { "id": 27, "name": "Disco Duro Externo 2TB WD My Passport", "category": "accessories", "price": 350000, "image": "img/disco-wd.webp" },
+    { "id": 28, "name": "Memoria USB-C Kingston 128GB", "category": "accessories", "price": 75000, "image": "img/usb-kingston.webp" },
+    
+    { "id": 30, "name": "Laptop Huawei MateBook D16", "category": "laptops", "price": 3100000, "image": "img/matebook-d16.webp" },
+    
+    { "id": 32, "name": "Cargador GaN Ugreen 65W Triple Puerto", "category": "accessories", "price": 160000, "image": "img/cargador-ugreen.webp" },
+   
+    { "id": 34, "name": "Laptop Lenovo IdeaPad Slim 3", "category": "laptops", "price": 1950000, "image": "img/ideapad-slim.webp" },
+    
+    { "id": 37, "name": "Monitor Curvo Samsung T55 24'", "category": "monitors", "price": 890000, "image": "img/samsung-t55.webp" },
+    { "id": 38, "name": "Laptop Microsoft Surface Laptop 5", "category": "laptops", "price": 5200000, "image": "img/surface-5.webp" }
+  
+]

@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="author" content="alejandro diaz y alejandro olmos "/>
+
+  <title>TechStore — Inventario</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700&family=Syne:wght@700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+
+  <!-- ════════════════════════ HEADER ════════════════════════ -->
+  <header class="site-header">
+    <a href="#" class="logo" aria-label="TechStore inicio">
+      <span class="logo__icon" aria-hidden="true">⬡</span>
+      <span class="logo__text">Tech<strong>Store</strong></span>
+    </a>
+    <nav class="header-nav" aria-label="Navegación principal">
+      <a href="#inventario" class="nav-link">Inventario</a>
+      <a href="#estadisticas" class="nav-link">Estadísticas</a>
+    </nav>
+  </header>
+
+  <!-- ════════════════════════ HERO ════════════════════════ -->
+  <section class="hero" aria-labelledby="hero-title">
+    <h1 id="hero-title" class="hero__title">
+      Gestión de<br /><em>Inventario Tech</em>
+    </h1>
+    <p class="hero__subtitle">Explora, filtra y analiza todos tus productos en un solo lugar.</p>
+  </section>
+
+  <!-- ════════════════════════ CONTROLES ════════════════════════ -->
+  <section class="controls" aria-label="Filtros y búsqueda" id="inventario">
+    <label class="search-wrapper" for="search-input">
+      <span class="search-wrapper__icon" aria-hidden="true">🔍</span>
+      <input
+        type="search"
+        id="search-input"
+        class="search-input"
+        placeholder="Buscar producto por nombre…"
+        autocomplete="off"
+        aria-label="Buscar producto"
+      />
+    </label>
+
+    <fieldset class="filter-group" aria-label="Filtrar por categoría">
+      <legend class="sr-only">Categoría</legend>
+      <button class="filter-btn active" data-category="all" type="button">Todos</button>
+      <button class="filter-btn" data-category="laptops" type="button">💻 Laptops</button>
+      <button class="filter-btn" data-category="monitors" type="button">🖥️ Monitores</button>
+      <button class="filter-btn" data-category="accessories" type="button">🎧 Accesorios</button>
+    </fieldset>
+  </section>
+
+  <!-- ════════════════════════ ESTADÍSTICAS ════════════════════════ -->
+  <section class="stats-bar" id="estadisticas" aria-label="Resumen del inventario">
+    <article class="stat-card" id="stat-total-value">
+      <header class="stat-card__header">
+        <span class="stat-card__icon" aria-hidden="true">💰</span>
+        <h2 class="stat-card__label">Valor total inventario</h2>
+      </header>
+      <p class="stat-card__value" id="total-value">—</p>
+    </article>
+    <article class="stat-card" id="stat-product-count">
+      <header class="stat-card__header">
+        <span class="stat-card__icon" aria-hidden="true">📦</span>
+        <h2 class="stat-card__label">Productos visibles</h2>
+      </header>
+      <p class="stat-card__value" id="visible-count">—</p>
+    </article>
+    <article class="stat-card" id="stat-avg-price">
+      <header class="stat-card__header">
+        <span class="stat-card__icon" aria-hidden="true">📊</span>
+        <h2 class="stat-card__label">Precio promedio</h2>
+      </header>
+      <p class="stat-card__value" id="avg-price">—</p>
+    </article>
+  </section>
+
+  <!-- ════════════════════════ GRID DE PRODUCTOS ════════════════════════ -->
+  <main class="products-section" aria-label="Lista de productos">
+    <p class="results-label" id="results-label" aria-live="polite"></p>
+    <ul class="products-grid" id="products-grid" role="list">
+      <!-- Productos renderizados por JS -->
+    </ul>
+    <p class="empty-state hidden" id="empty-state" aria-live="polite">
+      😕 No se encontraron productos para tu búsqueda.
+    </p>
+  </main>
+
+  <!-- ════════════════════════ FOOTER ════════════════════════ -->
+  <footer class="site-footer">
+    <p>© 2025 BY ALEJANDRO DIAZ Y ALEJANDRO OLMOS. · Inventario generado con <code>fetch()</code> + <code>async/await</code></p>
+  </footer> 
+
+  <script src="./app.js"></script>
+</body>
+</html>
